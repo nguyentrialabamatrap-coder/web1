@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crypto Insight</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'primary': {
+                'light': '#FBBF24', // amber-400
+                'dark': '#F59E0B', // amber-500
+              },
+              'background': {
+                'light': '#F9FAFB', // gray-50
+                'dark': '#111827', // gray-900
+              },
+              'surface': {
+                'light': '#FFFFFF',
+                'dark': '#1F2937', // gray-800
+              },
+              'text-primary': {
+                'light': '#111827', // gray-900
+                'dark': '#F9FAFB', // gray-50
+              },
+              'text-secondary': {
+                'light': '#4B5563', // gray-600
+                'dark': '#D1D5DB', // gray-300
+              },
+              'trending': '#EF4444', // red-500
+              'top-stories': '#3B82F6', // blue-500
+            },
+            keyframes: {
+              'fade-in': {
+                '0%': { opacity: '0', transform: 'translateY(-10px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              'fade-in-fast': {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              'scroll': {
+                '0%': { transform: 'translateX(0)' },
+                '100%': { transform: 'translateX(-50%)' },
+              },
+            },
+            animation: {
+              'fade-in': 'fade-in 0.5s ease-out forwards',
+              'fade-in-fast': 'fade-in-fast 0.2s ease-out forwards',
+              'scroll': 'scroll 40s linear infinite',
+            }
+          }
+        }
+      }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
